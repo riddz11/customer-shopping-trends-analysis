@@ -242,11 +242,10 @@ st.markdown('<div id="4-about-the-author"></div>', unsafe_allow_html=True)
 st.markdown("""
 <div class="mac-footer">
     <h4 style="margin-bottom: 6px; font-weight: 600;">Created by Riddhima Sinha</h4>
-    <p style="margin-bottom: 10px; color: #515154; font-size: 0.95rem;">
-        Data Analytics & Business Intelligence Portfolio Project
+    <p style="margin-bottom: 10px; color: #515154; font-size: 0.95rem;"> Exploratorary Data Analysis Project
     </p>
     <p style="margin-bottom: 0; font-size: 0.95rem;">
-        <a href="https://github.com/riddhimasinha" target="_blank">GitHub Repository</a> &nbsp;|&nbsp;
+        <a href="https://github.com/riddz11/customer-shopping-trends-analysis" target="_blank">GitHub Repository</a> &nbsp;|&nbsp;
         <a href="mailto:riddhima0811@gmail.com">riddhima0811@gmail.com</a> &nbsp;|&nbsp;
         <span>+91 7070567006</span>
     </p>
