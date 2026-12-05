@@ -39,10 +39,10 @@ An end-to-end retail data analytics and business intelligence project analyzing 
 
 ```text
 customer-shopping-trends-analysis/
-├── shopping_trends_updated.csv   # Raw cleaned dataset (3,900 rows, 18 columns)
-├── shopping_trends_enriched.csv  # Feature-engineered dataset (Age_Group, Spending_Tier)
-├── analysis.ipynb                # Exploratory Data Analysis (EDA) & statistical breakdown
-├── app.py                        # Interactive macOS-styled Streamlit dashboard
-├── eda_summary_charts.png        # 4-panel executive summary visualization
-├── requirements.txt              # Python dependencies
-└── README.md                     # Project documentation
+├── shopping_trends_updated.csv   
+├── shopping_trends_enriched.csv  
+├── analysis.ipynb                
+├── app.py                        
+├── eda_summary_charts.png        
+├── requirements.txt              
+└── README.md                     
